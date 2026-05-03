@@ -1,0 +1,571 @@
+id,name,category,purpose,price,energy_rating,family_size,room_size,power_usage,brand
+1,LG 1.5 Ton 5 Star AI DUAL Inverter Split AC,AC,cooling,45000,5,any,medium,1100,LG
+2,Voltas 1 Ton 3 Star Split AC,AC,cooling,30000,3,any,small,950,Voltas
+3,Daikin 2 Ton 4 Star Split AC,AC,cooling,55000,4,any,large,1800,Daikin
+4,Samsung 253 L 3 Star Inverter Double Door Refrigerator,Refrigerator,preserving,25000,3,medium,any,200,Samsung
+5,Whirlpool 190 L 4 Star Direct Cool Single Door Refrigerator,Refrigerator,preserving,15000,4,small,any,150,Whirlpool
+6,LG 655 L Frost Free Smart Inverter Double Door Refrigerator,Refrigerator,preserving,75000,4,large,any,300,LG
+7,Bosch 7 kg 5 Star Inverter Touch Control Fully Automatic Front Load,Washing Machine,cleaning,32000,5,medium,any,2000,Bosch
+8,IFB 6 Kg 5 Star Fully Automatic Front Load,Washing Machine,cleaning,24000,5,small,any,1000,IFB
+9,Samsung 8 kg 5 Star Inverter Fully Automatic Top Load,Washing Machine,cleaning,20000,5,large,any,800,Samsung
+10,Samsung 28 L Convection Microwave Oven,Microwave,cooking,12000,3,medium,any,2900,Samsung
+11,Bajaj 17 L Solo Microwave Oven,Microwave,cooking,5000,2,small,any,1200,Bajaj
+12,LG 32 L All in One Charcoal Convection Microwave,Microwave,cooking,18000,4,large,any,3200,LG
+13,Philips High Efficiency Air Purifier,Air Purifier,purifying,10000,4,any,medium,50,Philips
+14,Dyson Purifier Cool,Air Purifier,purifying,40000,5,any,large,40,Dyson
+15,Kent RO + UV + UF Water Purifier,Water Purifier,purifying,15000,4,medium,any,60,Kent
+16,Eureka Forbes Aquaguard Water Purifier,Water Purifier,purifying,18000,4,large,any,45,Eureka Forbes
+17,Havells 15 L Storage Water Heater,Geyser,heating,8000,5,medium,any,2000,Havells
+18,Bajaj 3 L Instant Water Heater,Geyser,heating,3500,3,small,any,3000,Bajaj
+19,Crompton 1200 mm High Speed Ceiling Fan,Fan,cooling,2500,4,any,medium,70,Crompton
+20,Havells 1400 mm Premium Ceiling Fan,Fan,cooling,4000,5,any,large,65,Havells
+21,Daikin Smart Water Purifier,Water Purifier,purifying,10000,2,large,any,70,Daikin
+22,Dyson 28 L Convection Microwave,Microwave,cooking,14000,4,medium,any,2830,Dyson
+23,Kent 2 Ton 4 Star Split AC,AC,cooling,47000,4,any,large,2200,Kent
+24,Philips Pro Air Purifier,Air Purifier,purifying,12000,3,any,large,80,Philips
+25,Eureka Forbes 8 kg Fully Automatic Top Load,Washing Machine,cleaning,21500,4,medium,any,2370,Eureka Forbes
+26,Bajaj Premium Fan,Fan,cooling,2500,5,any,large,90,Bajaj
+27,Daikin 1.5 Ton 3 Star Window AC,AC,cooling,48000,3,any,large,1160,Daikin
+28,Whirlpool Eco Water Purifier,Water Purifier,purifying,14500,5,small,any,50,Whirlpool
+29,Voltas 1.5 Ton 2 Star Split AC,AC,cooling,70000,2,any,small,930,Voltas
+30,Panasonic Inverter Fan,Fan,cooling,2500,4,any,large,100,Panasonic
+31,Havells 6 kg Fully Automatic Front Load,Washing Machine,cleaning,22500,1,medium,any,830,Havells
+32,Havells Eco Fan,Fan,cooling,2500,1,any,medium,80,Havells
+33,Voltas Premium Water Purifier,Water Purifier,purifying,12500,3,medium,any,70,Voltas
+34,Bajaj Premium Fan,Fan,cooling,6000,1,any,medium,80,Bajaj
+35,Godrej 9 kg Fully Automatic Top Load,Washing Machine,cleaning,14000,5,medium,any,1910,Godrej
+36,Lloyd 190 L 1 Star Refrigerator,Refrigerator,preserving,46000,1,medium,any,250,Lloyd
+37,Blue Star Elite Water Purifier,Water Purifier,purifying,20500,3,medium,any,80,Blue Star
+38,Voltas Premium Air Purifier,Air Purifier,purifying,35000,3,any,small,30,Voltas
+39,Bajaj Inverter Geyser,Geyser,heating,5000,4,small,any,2080,Bajaj
+40,Carrier 350 L 3 Star Refrigerator,Refrigerator,preserving,46000,3,small,any,210,Carrier
+41,Havells 7 kg Fully Automatic Top Load,Washing Machine,cleaning,18000,3,large,any,1630,Havells
+42,Crompton 32 L Convection Microwave,Microwave,cooking,21500,3,large,any,1580,Crompton
+43,Bajaj Inverter Air Purifier,Air Purifier,purifying,16000,3,any,medium,50,Bajaj
+44,LG 20 L Solo Microwave,Microwave,cooking,21000,1,medium,any,2720,LG
+45,Crompton 32 L Solo Microwave,Microwave,cooking,17500,4,small,any,1990,Crompton
+46,Samsung Premium Geyser,Geyser,heating,12000,5,small,any,2510,Samsung
+47,Panasonic 9 kg Fully Automatic Front Load,Washing Machine,cleaning,10000,2,medium,any,2060,Panasonic
+48,Kent 500 L 5 Star Refrigerator,Refrigerator,preserving,44500,5,small,any,370,Kent
+49,Godrej 500 L 5 Star Refrigerator,Refrigerator,preserving,14000,5,small,any,400,Godrej
+50,Panasonic Advanced Fan,Fan,cooling,3000,5,any,large,100,Panasonic
+51,Panasonic Advanced Geyser,Geyser,heating,15000,2,medium,any,2800,Panasonic
+52,IFB Premium Air Purifier,Air Purifier,purifying,37500,1,any,medium,60,IFB
+53,Whirlpool Inverter Water Purifier,Water Purifier,purifying,21000,4,medium,any,80,Whirlpool
+54,Eureka Forbes Smart Air Purifier,Air Purifier,purifying,37500,4,any,medium,80,Eureka Forbes
+55,Bosch 1.5 Ton 5 Star Split AC,AC,cooling,61000,5,any,medium,1240,Bosch
+56,Crompton 6 kg Fully Automatic Front Load,Washing Machine,cleaning,40500,4,small,any,1090,Crompton
+57,Eureka Forbes Inverter Air Purifier,Air Purifier,purifying,43500,2,any,small,80,Eureka Forbes
+58,Blue Star Premium Water Purifier,Water Purifier,purifying,15500,1,small,any,60,Blue Star
+59,Whirlpool Inverter Geyser,Geyser,heating,9500,3,small,any,2060,Whirlpool
+60,Whirlpool 1 Ton 2 Star Window AC,AC,cooling,42000,2,any,large,2180,Whirlpool
+61,Philips 8 kg Fully Automatic Front Load,Washing Machine,cleaning,33000,5,small,any,500,Philips
+62,Dyson 7 kg Fully Automatic Front Load,Washing Machine,cleaning,20000,3,medium,any,2060,Dyson
+63,Bosch Premium Air Purifier,Air Purifier,purifying,24000,2,any,small,40,Bosch
+64,Kent 190 L 5 Star Refrigerator,Refrigerator,preserving,77500,5,medium,any,210,Kent
+65,Godrej Elite Water Purifier,Water Purifier,purifying,16000,1,small,any,40,Godrej
+66,IFB Inverter Fan,Fan,cooling,2500,3,any,large,60,IFB
+67,Daikin Smart Air Purifier,Air Purifier,purifying,12500,1,any,medium,60,Daikin
+68,Daikin Advanced Geyser,Geyser,heating,13500,5,medium,any,2730,Daikin
+69,Bajaj 6 kg Fully Automatic Top Load,Washing Machine,cleaning,18500,4,large,any,2380,Bajaj
+70,Eureka Forbes Elite Air Purifier,Air Purifier,purifying,44000,1,any,large,30,Eureka Forbes
+71,LG Pro Water Purifier,Water Purifier,purifying,8500,4,small,any,80,LG
+72,Whirlpool Eco Geyser,Geyser,heating,4000,2,large,any,2930,Whirlpool
+73,Philips 8 kg Fully Automatic Top Load,Washing Machine,cleaning,40000,3,large,any,560,Philips
+74,Crompton 250 L 1 Star Refrigerator,Refrigerator,preserving,59000,1,large,any,250,Crompton
+75,Daikin 1.5 Ton 5 Star Split AC,AC,cooling,55500,5,any,small,2250,Daikin
+76,Godrej Advanced Fan,Fan,cooling,7500,1,any,small,90,Godrej
+77,IFB 32 L Solo Microwave,Microwave,cooking,18500,1,small,any,1100,IFB
+78,Carrier 1 Ton 1 Star Window AC,AC,cooling,32000,1,any,large,2190,Carrier
+79,Carrier 1 Ton 5 Star Window AC,AC,cooling,55500,5,any,small,1640,Carrier
+80,Panasonic Inverter Fan,Fan,cooling,6500,1,any,small,70,Panasonic
+81,Godrej 1 Ton 2 Star Split AC,AC,cooling,38500,2,any,small,1680,Godrej
+82,Daikin Advanced Fan,Fan,cooling,6500,3,any,large,90,Daikin
+83,Samsung Eco Geyser,Geyser,heating,9500,5,large,any,2860,Samsung
+84,Panasonic 9 kg Fully Automatic Top Load,Washing Machine,cleaning,46000,3,large,any,900,Panasonic
+85,Panasonic Inverter Geyser,Geyser,heating,5000,5,large,any,2840,Panasonic
+86,Kent 1 Ton 3 Star Split AC,AC,cooling,36000,3,any,medium,1670,Kent
+87,Kent Elite Geyser,Geyser,heating,14500,4,large,any,2350,Kent
+88,Haier Smart Air Purifier,Air Purifier,purifying,33000,3,any,small,40,Haier
+89,Lloyd Premium Fan,Fan,cooling,8000,2,any,small,60,Lloyd
+90,Godrej Advanced Fan,Fan,cooling,5000,1,any,large,60,Godrej
+91,Lloyd Inverter Geyser,Geyser,heating,10000,2,large,any,2760,Lloyd
+92,Daikin Advanced Geyser,Geyser,heating,11500,3,small,any,2560,Daikin
+93,Bajaj 8 kg Fully Automatic Top Load,Washing Machine,cleaning,10500,3,small,any,980,Bajaj
+94,Dyson 350 L 1 Star Refrigerator,Refrigerator,preserving,55500,1,medium,any,230,Dyson
+95,Blue Star Smart Fan,Fan,cooling,2500,1,any,large,50,Blue Star
+96,Samsung 20 L Solo Microwave,Microwave,cooking,12000,3,medium,any,1100,Samsung
+97,Havells Pro Air Purifier,Air Purifier,purifying,12000,4,any,large,80,Havells
+98,Lloyd 9 kg Fully Automatic Top Load,Washing Machine,cleaning,34000,4,medium,any,510,Lloyd
+99,Havells Smart Fan,Fan,cooling,2000,5,any,medium,100,Havells
+100,Samsung Elite Water Purifier,Water Purifier,purifying,8500,1,small,any,50,Samsung
+101,Bosch 190 L 4 Star Refrigerator,Refrigerator,preserving,41000,4,medium,any,330,Bosch
+102,Bosch Inverter Air Purifier,Air Purifier,purifying,27000,4,any,large,40,Bosch
+103,Lloyd Premium Geyser,Geyser,heating,8500,5,large,any,2570,Lloyd
+104,Dyson 1.5 Ton 1 Star Split AC,AC,cooling,57500,1,any,medium,1990,Dyson
+105,Dyson Pro Water Purifier,Water Purifier,purifying,10000,3,medium,any,80,Dyson
+106,Godrej Elite Geyser,Geyser,heating,7500,3,medium,any,2990,Godrej
+107,Bajaj Elite Air Purifier,Air Purifier,purifying,13000,3,any,large,40,Bajaj
+108,Blue Star 2 Ton 2 Star Window AC,AC,cooling,26000,2,any,small,1250,Blue Star
+109,Kent Inverter Water Purifier,Water Purifier,purifying,12500,5,small,any,50,Kent
+110,Havells Elite Water Purifier,Water Purifier,purifying,24500,3,medium,any,50,Havells
+111,Havells Premium Air Purifier,Air Purifier,purifying,16500,3,any,small,40,Havells
+112,Daikin Advanced Geyser,Geyser,heating,12000,2,small,any,2160,Daikin
+113,Samsung 6 kg Fully Automatic Front Load,Washing Machine,cleaning,15000,1,medium,any,530,Samsung
+114,Voltas 8 kg Fully Automatic Front Load,Washing Machine,cleaning,36500,4,small,any,910,Voltas
+115,Panasonic 32 L Convection Microwave,Microwave,cooking,5000,4,medium,any,2490,Panasonic
+116,Philips 1 Ton 5 Star Split AC,AC,cooling,59000,5,any,large,960,Philips
+117,Kent Inverter Fan,Fan,cooling,2500,1,any,large,90,Kent
+118,Daikin 190 L 4 Star Refrigerator,Refrigerator,preserving,50000,4,large,any,100,Daikin
+119,Eureka Forbes 6 kg Fully Automatic Top Load,Washing Machine,cleaning,27500,1,small,any,2470,Eureka Forbes
+120,Daikin Inverter Water Purifier,Water Purifier,purifying,10500,5,medium,any,70,Daikin
+121,Philips 350 L 2 Star Refrigerator,Refrigerator,preserving,54500,2,medium,any,330,Philips
+122,LG 1.5 Ton 2 Star Split AC,AC,cooling,51500,2,any,small,1480,LG
+123,Panasonic 250 L 1 Star Refrigerator,Refrigerator,preserving,76000,1,small,any,250,Panasonic
+124,Dyson Smart Air Purifier,Air Purifier,purifying,18500,4,any,large,50,Dyson
+125,IFB 7 kg Fully Automatic Top Load,Washing Machine,cleaning,32500,4,small,any,1370,IFB
+126,IFB Elite Water Purifier,Water Purifier,purifying,19000,2,small,any,40,IFB
+127,Panasonic 190 L 4 Star Refrigerator,Refrigerator,preserving,77000,4,medium,any,240,Panasonic
+128,Voltas Smart Fan,Fan,cooling,3500,2,any,small,50,Voltas
+129,Lloyd Eco Geyser,Geyser,heating,9500,3,large,any,2570,Lloyd
+130,Carrier 6 kg Fully Automatic Front Load,Washing Machine,cleaning,48000,3,medium,any,970,Carrier
+131,Samsung 500 L 4 Star Refrigerator,Refrigerator,preserving,49500,4,large,any,330,Samsung
+132,Dyson 20 L Convection Microwave,Microwave,cooking,7500,5,large,any,2460,Dyson
+133,Whirlpool 32 L Convection Microwave,Microwave,cooking,9500,1,large,any,1940,Whirlpool
+134,Bajaj 2 Ton 5 Star Window AC,AC,cooling,30500,5,any,small,2270,Bajaj
+135,Daikin 32 L Convection Microwave,Microwave,cooking,8000,3,small,any,3460,Daikin
+136,Godrej Elite Water Purifier,Water Purifier,purifying,21000,4,large,any,60,Godrej
+137,Carrier Elite Geyser,Geyser,heating,14000,3,small,any,2060,Carrier
+138,Daikin Inverter Water Purifier,Water Purifier,purifying,10500,3,large,any,70,Daikin
+139,IFB 1.5 Ton 2 Star Window AC,AC,cooling,29500,2,any,large,1960,IFB
+140,Dyson 32 L Solo Microwave,Microwave,cooking,23000,2,large,any,800,Dyson
+141,Godrej 1 Ton 3 Star Window AC,AC,cooling,60500,3,any,large,2430,Godrej
+142,Voltas Inverter Water Purifier,Water Purifier,purifying,15000,4,large,any,60,Voltas
+143,Bajaj Advanced Water Purifier,Water Purifier,purifying,24500,5,large,any,70,Bajaj
+144,Haier Elite Fan,Fan,cooling,1500,4,any,large,80,Haier
+145,Eureka Forbes 500 L 3 Star Refrigerator,Refrigerator,preserving,20000,3,large,any,110,Eureka Forbes
+146,Voltas 2 Ton 4 Star Window AC,AC,cooling,41000,4,any,large,1830,Voltas
+147,Crompton 250 L 4 Star Refrigerator,Refrigerator,preserving,35000,4,small,any,240,Crompton
+148,Philips 7 kg Fully Automatic Front Load,Washing Machine,cleaning,19000,2,medium,any,1970,Philips
+149,Haier 2 Ton 3 Star Window AC,AC,cooling,63000,3,any,small,2010,Haier
+150,Daikin 190 L 5 Star Refrigerator,Refrigerator,preserving,21500,5,large,any,400,Daikin
+151,Voltas Premium Air Purifier,Air Purifier,purifying,9000,3,any,medium,30,Voltas
+152,Godrej Pro Fan,Fan,cooling,7000,4,any,small,90,Godrej
+153,Voltas Inverter Air Purifier,Air Purifier,purifying,42500,2,any,large,70,Voltas
+154,Bajaj Smart Water Purifier,Water Purifier,purifying,8500,1,medium,any,80,Bajaj
+155,Bajaj Eco Fan,Fan,cooling,2500,4,any,small,60,Bajaj
+156,Carrier 20 L Solo Microwave,Microwave,cooking,18500,2,small,any,1550,Carrier
+157,Dyson Premium Air Purifier,Air Purifier,purifying,30500,1,any,large,30,Dyson
+158,Godrej Premium Water Purifier,Water Purifier,purifying,11000,4,medium,any,50,Godrej
+159,Bosch Eco Fan,Fan,cooling,5500,4,any,small,90,Bosch
+160,Whirlpool 20 L Solo Microwave,Microwave,cooking,6000,1,large,any,1630,Whirlpool
+161,Lloyd 9 kg Fully Automatic Top Load,Washing Machine,cleaning,30500,2,medium,any,1230,Lloyd
+162,Crompton 8 kg Fully Automatic Top Load,Washing Machine,cleaning,50000,3,small,any,850,Crompton
+163,Kent 8 kg Fully Automatic Top Load,Washing Machine,cleaning,29000,1,medium,any,1320,Kent
+164,Daikin 2 Ton 5 Star Split AC,AC,cooling,33000,5,any,large,1040,Daikin
+165,Lloyd 7 kg Fully Automatic Top Load,Washing Machine,cleaning,26500,3,large,any,2410,Lloyd
+166,IFB 350 L 3 Star Refrigerator,Refrigerator,preserving,71500,3,large,any,120,IFB
+167,Philips Eco Water Purifier,Water Purifier,purifying,18000,2,small,any,70,Philips
+168,Havells 1.5 Ton 5 Star Window AC,AC,cooling,54500,5,any,large,2280,Havells
+169,Bajaj 500 L 4 Star Refrigerator,Refrigerator,preserving,44000,4,small,any,320,Bajaj
+170,Daikin Smart Fan,Fan,cooling,7500,3,any,large,50,Daikin
+171,Samsung Pro Water Purifier,Water Purifier,purifying,12000,1,large,any,80,Samsung
+172,Bajaj Premium Geyser,Geyser,heating,4000,2,medium,any,2200,Bajaj
+173,Havells 350 L 1 Star Refrigerator,Refrigerator,preserving,22500,1,small,any,160,Havells
+174,Havells Eco Fan,Fan,cooling,1500,3,any,small,50,Havells
+175,Bosch 28 L Solo Microwave,Microwave,cooking,10000,3,small,any,860,Bosch
+176,Crompton Premium Water Purifier,Water Purifier,purifying,15500,5,medium,any,40,Crompton
+177,Carrier Advanced Fan,Fan,cooling,2000,2,any,medium,80,Carrier
+178,Eureka Forbes 1.5 Ton 5 Star Split AC,AC,cooling,53000,5,any,large,1680,Eureka Forbes
+179,Kent 28 L Solo Microwave,Microwave,cooking,8000,1,medium,any,1010,Kent
+180,Carrier 350 L 1 Star Refrigerator,Refrigerator,preserving,47000,1,large,any,240,Carrier
+181,Carrier Advanced Air Purifier,Air Purifier,purifying,39000,2,any,large,40,Carrier
+182,Blue Star Pro Fan,Fan,cooling,3000,1,any,medium,100,Blue Star
+183,Crompton Smart Water Purifier,Water Purifier,purifying,16000,1,medium,any,50,Crompton
+184,Daikin Smart Fan,Fan,cooling,7000,5,any,medium,70,Daikin
+185,Daikin Elite Air Purifier,Air Purifier,purifying,23500,2,any,small,80,Daikin
+186,Carrier Smart Fan,Fan,cooling,2500,5,any,medium,60,Carrier
+187,Bajaj Advanced Geyser,Geyser,heating,7500,3,small,any,2710,Bajaj
+188,Whirlpool 28 L Convection Microwave,Microwave,cooking,9000,2,medium,any,1640,Whirlpool
+189,Samsung 350 L 2 Star Refrigerator,Refrigerator,preserving,30500,2,large,any,240,Samsung
+190,Crompton 2 Ton 4 Star Window AC,AC,cooling,62500,4,any,small,1020,Crompton
+191,Haier Pro Geyser,Geyser,heating,12000,4,medium,any,2890,Haier
+192,Bosch Pro Air Purifier,Air Purifier,purifying,37000,4,any,medium,30,Bosch
+193,Haier 2 Ton 3 Star Window AC,AC,cooling,69500,3,any,small,2260,Haier
+194,Haier Smart Geyser,Geyser,heating,7500,2,large,any,2390,Haier
+195,Blue Star Premium Geyser,Geyser,heating,15000,2,large,any,2600,Blue Star
+196,Panasonic 190 L 3 Star Refrigerator,Refrigerator,preserving,62000,3,medium,any,260,Panasonic
+197,Voltas 250 L 1 Star Refrigerator,Refrigerator,preserving,75500,1,small,any,320,Voltas
+198,Kent Inverter Fan,Fan,cooling,1500,3,any,small,60,Kent
+199,Bajaj 2 Ton 2 Star Window AC,AC,cooling,44000,2,any,large,1120,Bajaj
+200,Havells 6 kg Fully Automatic Front Load,Washing Machine,cleaning,42000,1,small,any,1140,Havells
+201,Whirlpool 350 L 5 Star Refrigerator,Refrigerator,preserving,74500,5,small,any,270,Whirlpool
+202,Eureka Forbes Smart Air Purifier,Air Purifier,purifying,39500,1,any,medium,50,Eureka Forbes
+203,Bosch Advanced Fan,Fan,cooling,5000,4,any,small,70,Bosch
+204,Whirlpool Eco Geyser,Geyser,heating,13500,5,large,any,2010,Whirlpool
+205,Bosch Pro Air Purifier,Air Purifier,purifying,15000,3,any,large,40,Bosch
+206,Eureka Forbes Inverter Water Purifier,Water Purifier,purifying,13000,3,large,any,40,Eureka Forbes
+207,Carrier 1.5 Ton 4 Star Split AC,AC,cooling,69500,4,any,large,1000,Carrier
+208,Haier 8 kg Fully Automatic Front Load,Washing Machine,cleaning,27500,3,medium,any,960,Haier
+209,Bosch Elite Water Purifier,Water Purifier,purifying,16000,3,medium,any,40,Bosch
+210,Crompton 7 kg Fully Automatic Top Load,Washing Machine,cleaning,17000,3,large,any,1210,Crompton
+211,IFB Premium Geyser,Geyser,heating,15000,4,large,any,2150,IFB
+212,Panasonic 350 L 2 Star Refrigerator,Refrigerator,preserving,22500,2,medium,any,180,Panasonic
+213,Whirlpool Eco Air Purifier,Air Purifier,purifying,16500,5,any,small,40,Whirlpool
+214,Crompton 2 Ton 5 Star Split AC,AC,cooling,31000,5,any,large,1770,Crompton
+215,Kent Elite Geyser,Geyser,heating,7500,3,medium,any,2570,Kent
+216,Whirlpool Eco Fan,Fan,cooling,4000,1,any,small,70,Whirlpool
+217,Carrier 250 L 1 Star Refrigerator,Refrigerator,preserving,69000,1,large,any,120,Carrier
+218,Kent 28 L Solo Microwave,Microwave,cooking,8000,2,large,any,2320,Kent
+219,Whirlpool 250 L 5 Star Refrigerator,Refrigerator,preserving,80000,5,large,any,260,Whirlpool
+220,Bosch Smart Air Purifier,Air Purifier,purifying,22500,2,any,small,60,Bosch
+221,Haier 20 L Convection Microwave,Microwave,cooking,6000,4,large,any,1680,Haier
+222,Haier 6 kg Fully Automatic Front Load,Washing Machine,cleaning,18500,1,medium,any,1780,Haier
+223,Panasonic 9 kg Fully Automatic Top Load,Washing Machine,cleaning,46500,5,large,any,1680,Panasonic
+224,Godrej Smart Air Purifier,Air Purifier,purifying,27500,5,any,large,70,Godrej
+225,IFB Smart Water Purifier,Water Purifier,purifying,13500,5,medium,any,80,IFB
+226,Crompton 32 L Solo Microwave,Microwave,cooking,12000,4,small,any,2440,Crompton
+227,Havells 32 L Convection Microwave,Microwave,cooking,25000,1,large,any,1490,Havells
+228,Whirlpool 6 kg Fully Automatic Front Load,Washing Machine,cleaning,40500,2,medium,any,1280,Whirlpool
+229,Bajaj 8 kg Fully Automatic Front Load,Washing Machine,cleaning,50000,4,medium,any,570,Bajaj
+230,Bajaj 250 L 5 Star Refrigerator,Refrigerator,preserving,59000,5,large,any,190,Bajaj
+231,Dyson Advanced Air Purifier,Air Purifier,purifying,12000,1,any,small,40,Dyson
+232,Dyson Premium Fan,Fan,cooling,4500,2,any,large,80,Dyson
+233,Voltas Inverter Air Purifier,Air Purifier,purifying,30500,2,any,small,60,Voltas
+234,Haier Inverter Geyser,Geyser,heating,14500,3,medium,any,2920,Haier
+235,Kent 20 L Convection Microwave,Microwave,cooking,22500,5,small,any,3130,Kent
+236,Haier Elite Fan,Fan,cooling,5000,2,any,large,80,Haier
+237,Kent Advanced Geyser,Geyser,heating,6000,2,small,any,2580,Kent
+238,Blue Star Smart Air Purifier,Air Purifier,purifying,26000,3,any,small,60,Blue Star
+239,LG Pro Water Purifier,Water Purifier,purifying,25000,1,large,any,60,LG
+240,Bosch Pro Air Purifier,Air Purifier,purifying,38000,1,any,medium,30,Bosch
+241,Crompton 250 L 1 Star Refrigerator,Refrigerator,preserving,56500,1,small,any,260,Crompton
+242,Blue Star 500 L 1 Star Refrigerator,Refrigerator,preserving,80000,1,small,any,400,Blue Star
+243,Bosch Advanced Fan,Fan,cooling,1500,3,any,large,60,Bosch
+244,IFB Premium Water Purifier,Water Purifier,purifying,24500,4,small,any,70,IFB
+245,Daikin Pro Air Purifier,Air Purifier,purifying,14500,2,any,small,50,Daikin
+246,IFB 6 kg Fully Automatic Front Load,Washing Machine,cleaning,46000,2,medium,any,580,IFB
+247,Havells 350 L 4 Star Refrigerator,Refrigerator,preserving,68500,4,medium,any,310,Havells
+248,Haier Pro Fan,Fan,cooling,5000,5,any,small,60,Haier
+249,Panasonic Eco Water Purifier,Water Purifier,purifying,12500,1,small,any,60,Panasonic
+250,Godrej Smart Water Purifier,Water Purifier,purifying,14500,5,medium,any,50,Godrej
+251,Kent Elite Fan,Fan,cooling,6000,3,any,small,80,Kent
+252,Eureka Forbes Inverter Air Purifier,Air Purifier,purifying,44000,2,any,large,60,Eureka Forbes
+253,LG 1 Ton 1 Star Window AC,AC,cooling,41000,1,any,small,1570,LG
+254,IFB 190 L 1 Star Refrigerator,Refrigerator,preserving,30000,1,large,any,350,IFB
+255,Crompton 2 Ton 3 Star Split AC,AC,cooling,63500,3,any,medium,2380,Crompton
+256,Panasonic 32 L Convection Microwave,Microwave,cooking,19000,1,medium,any,1740,Panasonic
+257,Panasonic Premium Water Purifier,Water Purifier,purifying,24000,5,medium,any,70,Panasonic
+258,Haier Premium Water Purifier,Water Purifier,purifying,14000,4,medium,any,80,Haier
+259,Voltas Smart Air Purifier,Air Purifier,purifying,20500,2,any,medium,40,Voltas
+260,Whirlpool 250 L 1 Star Refrigerator,Refrigerator,preserving,33000,1,large,any,230,Whirlpool
+261,Havells 6 kg Fully Automatic Front Load,Washing Machine,cleaning,20000,2,small,any,660,Havells
+262,Carrier 1.5 Ton 4 Star Split AC,AC,cooling,47000,4,any,large,2420,Carrier
+263,Haier Pro Fan,Fan,cooling,7000,3,any,small,50,Haier
+264,Bajaj Smart Air Purifier,Air Purifier,purifying,42000,3,any,medium,60,Bajaj
+265,Havells Eco Geyser,Geyser,heating,3000,3,medium,any,2920,Havells
+266,Haier 500 L 5 Star Refrigerator,Refrigerator,preserving,24500,5,large,any,120,Haier
+267,Godrej 190 L 3 Star Refrigerator,Refrigerator,preserving,51000,3,small,any,330,Godrej
+268,Philips 20 L Solo Microwave,Microwave,cooking,4500,4,large,any,1520,Philips
+269,Philips Elite Air Purifier,Air Purifier,purifying,45000,3,any,small,60,Philips
+270,Haier 190 L 2 Star Refrigerator,Refrigerator,preserving,26000,2,small,any,330,Haier
+271,LG Inverter Air Purifier,Air Purifier,purifying,26500,5,any,large,30,LG
+272,Bajaj Elite Water Purifier,Water Purifier,purifying,17500,3,small,any,40,Bajaj
+273,Eureka Forbes Elite Geyser,Geyser,heating,4000,3,large,any,2990,Eureka Forbes
+274,Bosch Elite Air Purifier,Air Purifier,purifying,12000,1,any,medium,50,Bosch
+275,Panasonic 500 L 5 Star Refrigerator,Refrigerator,preserving,15000,5,small,any,160,Panasonic
+276,Havells 20 L Solo Microwave,Microwave,cooking,24500,1,large,any,2710,Havells
+277,Bajaj 6 kg Fully Automatic Top Load,Washing Machine,cleaning,43500,3,small,any,2250,Bajaj
+278,Daikin 1.5 Ton 4 Star Split AC,AC,cooling,54000,4,any,large,1740,Daikin
+279,Daikin 28 L Convection Microwave,Microwave,cooking,23000,3,medium,any,1220,Daikin
+280,Carrier 6 kg Fully Automatic Front Load,Washing Machine,cleaning,14000,3,large,any,1600,Carrier
+281,Kent 1 Ton 4 Star Window AC,AC,cooling,34000,4,any,medium,2450,Kent
+282,Blue Star Eco Geyser,Geyser,heating,11000,5,large,any,2090,Blue Star
+283,LG Premium Geyser,Geyser,heating,11500,2,large,any,2820,LG
+284,Kent Pro Geyser,Geyser,heating,7500,5,large,any,2920,Kent
+285,Bajaj Pro Air Purifier,Air Purifier,purifying,8000,2,any,large,70,Bajaj
+286,Bosch 28 L Solo Microwave,Microwave,cooking,5500,2,medium,any,2410,Bosch
+287,Daikin Smart Fan,Fan,cooling,1500,5,any,medium,70,Daikin
+288,Havells 32 L Solo Microwave,Microwave,cooking,7500,4,small,any,3260,Havells
+289,Bajaj Smart Air Purifier,Air Purifier,purifying,20000,5,any,large,30,Bajaj
+290,Crompton Advanced Fan,Fan,cooling,4500,3,any,large,60,Crompton
+291,LG Smart Geyser,Geyser,heating,6000,4,medium,any,2920,LG
+292,Philips Elite Air Purifier,Air Purifier,purifying,37000,4,any,small,50,Philips
+293,Bajaj Pro Air Purifier,Air Purifier,purifying,15500,1,any,large,50,Bajaj
+294,Daikin 350 L 1 Star Refrigerator,Refrigerator,preserving,31000,1,large,any,270,Daikin
+295,Eureka Forbes Inverter Water Purifier,Water Purifier,purifying,22000,3,medium,any,80,Eureka Forbes
+296,LG 2 Ton 5 Star Split AC,AC,cooling,55000,5,any,large,1280,LG
+297,IFB 250 L 2 Star Refrigerator,Refrigerator,preserving,66500,2,large,any,120,IFB
+298,Daikin 1 Ton 1 Star Split AC,AC,cooling,52000,1,any,medium,980,Daikin
+299,Philips 500 L 4 Star Refrigerator,Refrigerator,preserving,45000,4,small,any,360,Philips
+300,Whirlpool 8 kg Fully Automatic Front Load,Washing Machine,cleaning,30500,4,large,any,1750,Whirlpool
+301,LG 32 L Solo Microwave,Microwave,cooking,6500,5,large,any,2470,LG
+302,Panasonic Eco Water Purifier,Water Purifier,purifying,18500,1,large,any,50,Panasonic
+303,Havells 32 L Solo Microwave,Microwave,cooking,18500,1,large,any,3190,Havells
+304,Voltas 190 L 5 Star Refrigerator,Refrigerator,preserving,29500,5,small,any,100,Voltas
+305,IFB 500 L 1 Star Refrigerator,Refrigerator,preserving,16500,1,medium,any,140,IFB
+306,Eureka Forbes Smart Fan,Fan,cooling,8000,4,any,small,80,Eureka Forbes
+307,Panasonic Eco Water Purifier,Water Purifier,purifying,14500,3,medium,any,40,Panasonic
+308,Bosch 6 kg Fully Automatic Top Load,Washing Machine,cleaning,50000,1,medium,any,1840,Bosch
+309,Carrier 32 L Solo Microwave,Microwave,cooking,20000,5,large,any,1170,Carrier
+310,Bosch Inverter Air Purifier,Air Purifier,purifying,21500,1,any,small,50,Bosch
+311,Panasonic Smart Air Purifier,Air Purifier,purifying,44000,4,any,medium,80,Panasonic
+312,Bosch 190 L 3 Star Refrigerator,Refrigerator,preserving,50000,3,large,any,400,Bosch
+313,Bajaj Advanced Geyser,Geyser,heating,9000,3,medium,any,2920,Bajaj
+314,Kent 500 L 2 Star Refrigerator,Refrigerator,preserving,48500,2,large,any,200,Kent
+315,Panasonic 350 L 3 Star Refrigerator,Refrigerator,preserving,79500,3,medium,any,360,Panasonic
+316,Bosch 500 L 1 Star Refrigerator,Refrigerator,preserving,34500,1,large,any,330,Bosch
+317,Kent 250 L 2 Star Refrigerator,Refrigerator,preserving,53000,2,small,any,160,Kent
+318,Eureka Forbes 32 L Convection Microwave,Microwave,cooking,7000,5,medium,any,2180,Eureka Forbes
+319,Blue Star Inverter Geyser,Geyser,heating,12500,1,medium,any,2790,Blue Star
+320,Haier 32 L Solo Microwave,Microwave,cooking,5000,4,medium,any,2810,Haier
+321,Panasonic Advanced Air Purifier,Air Purifier,purifying,20000,4,any,medium,80,Panasonic
+322,Philips Smart Geyser,Geyser,heating,6000,5,large,any,2440,Philips
+323,Dyson 9 kg Fully Automatic Top Load,Washing Machine,cleaning,32000,2,medium,any,2350,Dyson
+324,Eureka Forbes 28 L Solo Microwave,Microwave,cooking,10000,2,medium,any,1700,Eureka Forbes
+325,Voltas Advanced Water Purifier,Water Purifier,purifying,15500,2,large,any,40,Voltas
+326,IFB 500 L 5 Star Refrigerator,Refrigerator,preserving,67000,5,large,any,380,IFB
+327,Godrej Premium Air Purifier,Air Purifier,purifying,35500,5,any,medium,60,Godrej
+328,Blue Star 190 L 5 Star Refrigerator,Refrigerator,preserving,17000,5,small,any,160,Blue Star
+329,Eureka Forbes Smart Fan,Fan,cooling,4000,1,any,large,50,Eureka Forbes
+330,Kent Inverter Geyser,Geyser,heating,5500,3,small,any,2750,Kent
+331,Daikin 6 kg Fully Automatic Front Load,Washing Machine,cleaning,48500,3,large,any,1000,Daikin
+332,Bajaj 1 Ton 3 Star Split AC,AC,cooling,66500,3,any,small,1100,Bajaj
+333,Carrier 9 kg Fully Automatic Top Load,Washing Machine,cleaning,46000,4,medium,any,1840,Carrier
+334,Havells Eco Fan,Fan,cooling,6500,2,any,large,80,Havells
+335,Samsung Inverter Water Purifier,Water Purifier,purifying,17000,5,medium,any,70,Samsung
+336,Eureka Forbes 9 kg Fully Automatic Top Load,Washing Machine,cleaning,42000,3,small,any,990,Eureka Forbes
+337,Carrier 8 kg Fully Automatic Top Load,Washing Machine,cleaning,37000,1,large,any,2240,Carrier
+338,Crompton 8 kg Fully Automatic Top Load,Washing Machine,cleaning,20500,1,small,any,1290,Crompton
+339,Samsung Premium Fan,Fan,cooling,1500,5,any,large,90,Samsung
+340,Bajaj 28 L Solo Microwave,Microwave,cooking,22000,1,small,any,2260,Bajaj
+341,Lloyd Inverter Geyser,Geyser,heating,15000,4,small,any,2250,Lloyd
+342,Kent 28 L Solo Microwave,Microwave,cooking,7500,1,medium,any,2760,Kent
+343,Voltas Pro Water Purifier,Water Purifier,purifying,18000,2,small,any,40,Voltas
+344,Havells Advanced Water Purifier,Water Purifier,purifying,22500,5,large,any,80,Havells
+345,Carrier 2 Ton 2 Star Window AC,AC,cooling,69000,2,any,medium,1620,Carrier
+346,Haier Advanced Air Purifier,Air Purifier,purifying,17000,2,any,small,60,Haier
+347,LG Advanced Fan,Fan,cooling,6000,4,any,small,90,LG
+348,Daikin Elite Geyser,Geyser,heating,9500,1,medium,any,2290,Daikin
+349,Lloyd Pro Geyser,Geyser,heating,15000,2,small,any,2820,Lloyd
+350,IFB Pro Water Purifier,Water Purifier,purifying,10000,1,large,any,70,IFB
+351,Daikin 28 L Solo Microwave,Microwave,cooking,13500,3,medium,any,1150,Daikin
+352,Blue Star 9 kg Fully Automatic Top Load,Washing Machine,cleaning,49500,3,small,any,880,Blue Star
+353,Daikin Pro Air Purifier,Air Purifier,purifying,37500,1,any,large,40,Daikin
+354,Blue Star 250 L 4 Star Refrigerator,Refrigerator,preserving,53500,4,small,any,130,Blue Star
+355,Panasonic Inverter Water Purifier,Water Purifier,purifying,12500,3,large,any,50,Panasonic
+356,Philips Elite Air Purifier,Air Purifier,purifying,25000,5,any,small,50,Philips
+357,Philips 7 kg Fully Automatic Front Load,Washing Machine,cleaning,44500,2,small,any,1280,Philips
+358,Daikin Elite Geyser,Geyser,heating,14000,5,small,any,2980,Daikin
+359,Carrier 28 L Convection Microwave,Microwave,cooking,11500,2,small,any,2670,Carrier
+360,Bosch Elite Fan,Fan,cooling,8000,2,any,small,50,Bosch
+361,Carrier 2 Ton 3 Star Split AC,AC,cooling,46500,3,any,small,1580,Carrier
+362,Whirlpool Premium Air Purifier,Air Purifier,purifying,10500,2,any,large,30,Whirlpool
+363,Kent Elite Geyser,Geyser,heating,9500,3,small,any,2650,Kent
+364,Samsung Advanced Air Purifier,Air Purifier,purifying,35000,3,any,medium,70,Samsung
+365,Crompton 1 Ton 4 Star Split AC,AC,cooling,49500,4,any,small,1950,Crompton
+366,Panasonic Inverter Fan,Fan,cooling,4000,4,any,medium,100,Panasonic
+367,Kent 20 L Convection Microwave,Microwave,cooking,23000,4,small,any,840,Kent
+368,Blue Star Inverter Water Purifier,Water Purifier,purifying,13500,1,small,any,50,Blue Star
+369,Carrier 2 Ton 3 Star Split AC,AC,cooling,55000,3,any,small,1610,Carrier
+370,Philips Pro Fan,Fan,cooling,7000,1,any,small,90,Philips
+371,Kent 32 L Convection Microwave,Microwave,cooking,4500,4,large,any,1090,Kent
+372,Haier Inverter Geyser,Geyser,heating,3000,1,medium,any,2490,Haier
+373,Whirlpool Premium Air Purifier,Air Purifier,purifying,18500,2,any,large,40,Whirlpool
+374,Bosch 8 kg Fully Automatic Top Load,Washing Machine,cleaning,31500,2,small,any,1920,Bosch
+375,Eureka Forbes Eco Air Purifier,Air Purifier,purifying,27000,5,any,small,70,Eureka Forbes
+376,Haier 2 Ton 5 Star Window AC,AC,cooling,32500,5,any,medium,1700,Haier
+377,Blue Star 1 Ton 1 Star Window AC,AC,cooling,63000,1,any,small,1000,Blue Star
+378,Bosch Pro Water Purifier,Water Purifier,purifying,20000,1,large,any,70,Bosch
+379,Bosch Elite Water Purifier,Water Purifier,purifying,22000,3,large,any,60,Bosch
+380,Voltas Eco Water Purifier,Water Purifier,purifying,22000,1,medium,any,70,Voltas
+381,Carrier 1.5 Ton 4 Star Split AC,AC,cooling,33000,4,any,small,2410,Carrier
+382,Havells Premium Air Purifier,Air Purifier,purifying,31500,1,any,medium,50,Havells
+383,Whirlpool 1.5 Ton 1 Star Window AC,AC,cooling,68000,1,any,small,2160,Whirlpool
+384,Eureka Forbes Inverter Geyser,Geyser,heating,4500,2,large,any,2040,Eureka Forbes
+385,Philips Premium Air Purifier,Air Purifier,purifying,28500,2,any,large,30,Philips
+386,Samsung Pro Water Purifier,Water Purifier,purifying,15000,4,small,any,80,Samsung
+387,Bajaj Premium Air Purifier,Air Purifier,purifying,25500,2,any,medium,80,Bajaj
+388,Dyson 8 kg Fully Automatic Front Load,Washing Machine,cleaning,12000,1,large,any,1640,Dyson
+389,Voltas 32 L Convection Microwave,Microwave,cooking,6500,2,small,any,1080,Voltas
+390,Carrier 1 Ton 5 Star Split AC,AC,cooling,35500,5,any,small,2020,Carrier
+391,Blue Star 350 L 1 Star Refrigerator,Refrigerator,preserving,54000,1,large,any,160,Blue Star
+392,LG 7 kg Fully Automatic Front Load,Washing Machine,cleaning,18500,1,large,any,1770,LG
+393,Bosch 7 kg Fully Automatic Top Load,Washing Machine,cleaning,15500,3,large,any,2310,Bosch
+394,Whirlpool 2 Ton 1 Star Split AC,AC,cooling,48500,1,any,medium,1000,Whirlpool
+395,Carrier 1.5 Ton 5 Star Split AC,AC,cooling,63000,5,any,medium,2130,Carrier
+396,Voltas 28 L Convection Microwave,Microwave,cooking,4500,1,medium,any,3350,Voltas
+397,Whirlpool 20 L Convection Microwave,Microwave,cooking,7000,3,large,any,3080,Whirlpool
+398,Crompton Eco Fan,Fan,cooling,5500,4,any,medium,100,Crompton
+399,Godrej Eco Water Purifier,Water Purifier,purifying,13500,5,large,any,70,Godrej
+400,Voltas 8 kg Fully Automatic Front Load,Washing Machine,cleaning,32000,5,small,any,1950,Voltas
+401,Godrej 28 L Solo Microwave,Microwave,cooking,10500,1,medium,any,2340,Godrej
+402,LG Premium Geyser,Geyser,heating,5500,5,medium,any,2390,LG
+403,Godrej Pro Fan,Fan,cooling,4000,4,any,small,50,Godrej
+404,Crompton Inverter Fan,Fan,cooling,5000,2,any,large,50,Crompton
+405,Voltas 2 Ton 1 Star Window AC,AC,cooling,51000,1,any,medium,1340,Voltas
+406,Philips Advanced Water Purifier,Water Purifier,purifying,19000,2,medium,any,40,Philips
+407,Bosch Elite Water Purifier,Water Purifier,purifying,13500,1,small,any,70,Bosch
+408,Lloyd Smart Water Purifier,Water Purifier,purifying,18500,2,small,any,80,Lloyd
+409,Bosch Pro Water Purifier,Water Purifier,purifying,24000,1,small,any,80,Bosch
+410,Bajaj 28 L Solo Microwave,Microwave,cooking,7000,1,small,any,1590,Bajaj
+411,Voltas Premium Geyser,Geyser,heating,6500,1,medium,any,2580,Voltas
+412,Haier 1.5 Ton 1 Star Window AC,AC,cooling,39000,1,any,large,1990,Haier
+413,LG 28 L Solo Microwave,Microwave,cooking,9500,5,large,any,3240,LG
+414,Havells Premium Air Purifier,Air Purifier,purifying,41500,2,any,large,80,Havells
+415,Kent 8 kg Fully Automatic Front Load,Washing Machine,cleaning,40000,1,small,any,1970,Kent
+416,Whirlpool 28 L Solo Microwave,Microwave,cooking,10000,4,medium,any,850,Whirlpool
+417,Blue Star 9 kg Fully Automatic Top Load,Washing Machine,cleaning,20000,2,large,any,970,Blue Star
+418,Bajaj Smart Fan,Fan,cooling,6000,4,any,small,80,Bajaj
+419,Blue Star Premium Water Purifier,Water Purifier,purifying,24500,4,large,any,60,Blue Star
+420,Lloyd 190 L 4 Star Refrigerator,Refrigerator,preserving,77500,4,small,any,140,Lloyd
+421,Voltas 1 Ton 4 Star Window AC,AC,cooling,26500,4,any,medium,1630,Voltas
+422,Kent Eco Water Purifier,Water Purifier,purifying,18000,4,small,any,40,Kent
+423,Godrej 500 L 3 Star Refrigerator,Refrigerator,preserving,54000,3,medium,any,370,Godrej
+424,Daikin 28 L Convection Microwave,Microwave,cooking,24500,3,large,any,2040,Daikin
+425,Philips Advanced Air Purifier,Air Purifier,purifying,29000,4,any,small,70,Philips
+426,Samsung 250 L 4 Star Refrigerator,Refrigerator,preserving,46500,4,large,any,330,Samsung
+427,Daikin Eco Water Purifier,Water Purifier,purifying,11000,3,medium,any,80,Daikin
+428,Eureka Forbes 28 L Convection Microwave,Microwave,cooking,18000,4,small,any,3080,Eureka Forbes
+429,Dyson Pro Water Purifier,Water Purifier,purifying,8000,1,medium,any,60,Dyson
+430,Dyson Elite Water Purifier,Water Purifier,purifying,11500,5,small,any,40,Dyson
+431,Carrier Pro Fan,Fan,cooling,7500,5,any,medium,80,Carrier
+432,IFB Pro Air Purifier,Air Purifier,purifying,25000,1,any,small,40,IFB
+433,Kent 9 kg Fully Automatic Top Load,Washing Machine,cleaning,12500,1,large,any,1880,Kent
+434,Bosch Pro Air Purifier,Air Purifier,purifying,24500,3,any,small,60,Bosch
+435,Philips Inverter Air Purifier,Air Purifier,purifying,35000,4,any,small,70,Philips
+436,Godrej Elite Air Purifier,Air Purifier,purifying,40500,5,any,medium,30,Godrej
+437,Eureka Forbes 1.5 Ton 1 Star Split AC,AC,cooling,40000,1,any,small,2310,Eureka Forbes
+438,Panasonic Advanced Water Purifier,Water Purifier,purifying,20000,1,medium,any,70,Panasonic
+439,Bosch Smart Geyser,Geyser,heating,8000,4,medium,any,2820,Bosch
+440,Kent Smart Water Purifier,Water Purifier,purifying,20500,3,medium,any,40,Kent
+441,Bajaj Inverter Air Purifier,Air Purifier,purifying,11500,5,any,large,50,Bajaj
+442,Haier 1 Ton 2 Star Split AC,AC,cooling,43500,2,any,large,1460,Haier
+443,Whirlpool 20 L Convection Microwave,Microwave,cooking,8000,4,medium,any,1340,Whirlpool
+444,Philips Advanced Air Purifier,Air Purifier,purifying,24000,1,any,small,40,Philips
+445,Daikin 350 L 3 Star Refrigerator,Refrigerator,preserving,21000,3,medium,any,270,Daikin
+446,Bajaj 9 kg Fully Automatic Front Load,Washing Machine,cleaning,28500,3,medium,any,650,Bajaj
+447,Eureka Forbes Advanced Air Purifier,Air Purifier,purifying,33000,1,any,large,30,Eureka Forbes
+448,Eureka Forbes Elite Water Purifier,Water Purifier,purifying,8500,1,medium,any,50,Eureka Forbes
+449,Lloyd Elite Fan,Fan,cooling,6500,5,any,large,70,Lloyd
+450,Panasonic 190 L 4 Star Refrigerator,Refrigerator,preserving,47500,4,medium,any,350,Panasonic
+451,Bajaj Elite Water Purifier,Water Purifier,purifying,24000,2,large,any,40,Bajaj
+452,Samsung 28 L Convection Microwave,Microwave,cooking,10000,4,small,any,1860,Samsung
+453,Philips 7 kg Fully Automatic Front Load,Washing Machine,cleaning,20000,2,large,any,2040,Philips
+454,Samsung Pro Water Purifier,Water Purifier,purifying,12500,1,large,any,70,Samsung
+455,Philips 1.5 Ton 1 Star Window AC,AC,cooling,35000,1,any,large,1330,Philips
+456,Havells Advanced Air Purifier,Air Purifier,purifying,42500,2,any,large,80,Havells
+457,Bosch Elite Water Purifier,Water Purifier,purifying,15000,2,medium,any,60,Bosch
+458,Lloyd Smart Geyser,Geyser,heating,8000,4,small,any,2270,Lloyd
+459,Eureka Forbes 28 L Convection Microwave,Microwave,cooking,11000,4,medium,any,1460,Eureka Forbes
+460,LG 190 L 5 Star Refrigerator,Refrigerator,preserving,32500,5,small,any,380,LG
+461,Panasonic 9 kg Fully Automatic Front Load,Washing Machine,cleaning,21000,3,large,any,610,Panasonic
+462,LG Pro Water Purifier,Water Purifier,purifying,20000,1,small,any,50,LG
+463,Blue Star 8 kg Fully Automatic Top Load,Washing Machine,cleaning,26000,2,small,any,740,Blue Star
+464,Panasonic 190 L 2 Star Refrigerator,Refrigerator,preserving,53000,2,small,any,240,Panasonic
+465,Philips 1 Ton 2 Star Split AC,AC,cooling,67500,2,any,medium,1780,Philips
+466,Haier 2 Ton 4 Star Window AC,AC,cooling,34000,4,any,medium,1280,Haier
+467,Philips 250 L 4 Star Refrigerator,Refrigerator,preserving,36000,4,medium,any,110,Philips
+468,Samsung Advanced Water Purifier,Water Purifier,purifying,9500,2,large,any,70,Samsung
+469,Haier Eco Air Purifier,Air Purifier,purifying,36000,1,any,medium,30,Haier
+470,Lloyd 500 L 4 Star Refrigerator,Refrigerator,preserving,55500,4,medium,any,210,Lloyd
+471,Bosch Premium Fan,Fan,cooling,2500,2,any,medium,100,Bosch
+472,Havells 350 L 2 Star Refrigerator,Refrigerator,preserving,32500,2,large,any,330,Havells
+473,Haier Eco Water Purifier,Water Purifier,purifying,8000,1,medium,any,80,Haier
+474,Carrier 6 kg Fully Automatic Front Load,Washing Machine,cleaning,11500,5,small,any,2060,Carrier
+475,Daikin 32 L Convection Microwave,Microwave,cooking,14500,5,medium,any,1130,Daikin
+476,Daikin 1 Ton 3 Star Window AC,AC,cooling,65000,3,any,large,1370,Daikin
+477,Carrier 1 Ton 4 Star Split AC,AC,cooling,58000,4,any,small,1870,Carrier
+478,Crompton Premium Fan,Fan,cooling,1500,2,any,medium,80,Crompton
+479,Panasonic 9 kg Fully Automatic Top Load,Washing Machine,cleaning,15000,3,small,any,1110,Panasonic
+480,IFB Inverter Fan,Fan,cooling,4500,3,any,large,90,IFB
+481,Blue Star Pro Air Purifier,Air Purifier,purifying,13500,4,any,medium,50,Blue Star
+482,Lloyd Advanced Water Purifier,Water Purifier,purifying,14500,5,medium,any,70,Lloyd
+483,IFB Premium Fan,Fan,cooling,4000,2,any,medium,90,IFB
+484,Bajaj Premium Fan,Fan,cooling,3000,3,any,small,50,Bajaj
+485,Bajaj 1 Ton 4 Star Window AC,AC,cooling,33000,4,any,large,1220,Bajaj
+486,Lloyd Elite Geyser,Geyser,heating,9000,3,large,any,2980,Lloyd
+487,Dyson Elite Air Purifier,Air Purifier,purifying,37000,1,any,large,50,Dyson
+488,Haier Inverter Air Purifier,Air Purifier,purifying,26500,2,any,large,60,Haier
+489,Kent Elite Water Purifier,Water Purifier,purifying,14000,4,medium,any,70,Kent
+490,IFB Eco Air Purifier,Air Purifier,purifying,9000,2,any,large,80,IFB
+491,IFB Elite Air Purifier,Air Purifier,purifying,38500,3,any,medium,70,IFB
+492,Dyson 20 L Convection Microwave,Microwave,cooking,17500,1,small,any,2980,Dyson
+493,Bosch 28 L Convection Microwave,Microwave,cooking,13500,3,large,any,1670,Bosch
+494,Godrej Elite Water Purifier,Water Purifier,purifying,9000,4,medium,any,70,Godrej
+495,Godrej Premium Water Purifier,Water Purifier,purifying,16000,4,small,any,40,Godrej
+496,LG 7 kg Fully Automatic Front Load,Washing Machine,cleaning,16000,3,large,any,1630,LG
+497,Voltas 190 L 5 Star Refrigerator,Refrigerator,preserving,25000,5,large,any,330,Voltas
+498,Kent Eco Water Purifier,Water Purifier,purifying,21000,3,small,any,70,Kent
+499,Voltas 500 L 5 Star Refrigerator,Refrigerator,preserving,23500,5,small,any,270,Voltas
+500,Haier 190 L 4 Star Refrigerator,Refrigerator,preserving,34500,4,large,any,100,Haier
+501,Havells Smart Air Purifier,Air Purifier,purifying,13000,5,any,large,50,Havells
+502,Havells 8 kg Fully Automatic Front Load,Washing Machine,cleaning,25500,2,medium,any,1170,Havells
+503,Panasonic Inverter Water Purifier,Water Purifier,purifying,8500,2,small,any,70,Panasonic
+504,IFB 20 L Solo Microwave,Microwave,cooking,22000,4,small,any,3000,IFB
+505,Kent 500 L 1 Star Refrigerator,Refrigerator,preserving,67000,1,small,any,150,Kent
+506,Havells 20 L Solo Microwave,Microwave,cooking,10500,1,small,any,2880,Havells
+507,Crompton 7 kg Fully Automatic Top Load,Washing Machine,cleaning,31000,4,medium,any,1630,Crompton
+508,Voltas 8 kg Fully Automatic Top Load,Washing Machine,cleaning,22500,2,small,any,1830,Voltas
+509,Eureka Forbes Eco Air Purifier,Air Purifier,purifying,35500,5,any,small,80,Eureka Forbes
+510,Haier Advanced Geyser,Geyser,heating,8500,5,medium,any,2940,Haier
+511,IFB Premium Geyser,Geyser,heating,14000,1,large,any,2660,IFB
+512,Voltas Premium Fan,Fan,cooling,5500,3,any,medium,60,Voltas
+513,LG 500 L 4 Star Refrigerator,Refrigerator,preserving,42000,4,small,any,360,LG
+514,Samsung Inverter Air Purifier,Air Purifier,purifying,31500,4,any,large,30,Samsung
+515,IFB Smart Geyser,Geyser,heating,4500,5,medium,any,2560,IFB
+516,Voltas Premium Fan,Fan,cooling,4500,2,any,small,90,Voltas
+517,Philips Inverter Geyser,Geyser,heating,4000,3,small,any,2530,Philips
+518,Philips 250 L 3 Star Refrigerator,Refrigerator,preserving,56000,3,medium,any,360,Philips
+519,Bosch Pro Geyser,Geyser,heating,6500,3,small,any,2260,Bosch
+520,Philips Pro Geyser,Geyser,heating,14500,4,medium,any,2710,Philips
+521,Panasonic 9 kg Fully Automatic Top Load,Washing Machine,cleaning,29000,4,medium,any,2290,Panasonic
+522,LG 2 Ton 4 Star Split AC,AC,cooling,27500,4,any,small,1150,LG
+523,Bosch Advanced Air Purifier,Air Purifier,purifying,25000,4,any,small,70,Bosch
+524,Daikin Smart Geyser,Geyser,heating,12500,3,large,any,2810,Daikin
+525,Philips 7 kg Fully Automatic Top Load,Washing Machine,cleaning,46000,2,small,any,1240,Philips
+526,Philips 250 L 3 Star Refrigerator,Refrigerator,preserving,75000,3,large,any,320,Philips
+527,Carrier Eco Air Purifier,Air Purifier,purifying,27000,2,any,small,40,Carrier
+528,Philips Premium Geyser,Geyser,heating,7000,4,medium,any,2090,Philips
+529,Eureka Forbes 1 Ton 2 Star Split AC,AC,cooling,52000,2,any,small,1480,Eureka Forbes
+530,Bosch Advanced Air Purifier,Air Purifier,purifying,45000,5,any,small,60,Bosch
+531,Bosch Elite Air Purifier,Air Purifier,purifying,8500,3,any,large,70,Bosch
+532,IFB 20 L Solo Microwave,Microwave,cooking,5000,5,small,any,1800,IFB
+533,Crompton Eco Geyser,Geyser,heating,6500,3,large,any,2220,Crompton
+534,Carrier 2 Ton 4 Star Split AC,AC,cooling,37500,4,any,medium,1030,Carrier
+535,Samsung Advanced Air Purifier,Air Purifier,purifying,32500,2,any,small,80,Samsung
+536,Daikin Inverter Fan,Fan,cooling,8000,5,any,large,50,Daikin
+537,LG Pro Fan,Fan,cooling,1500,1,any,medium,90,LG
+538,Kent Pro Fan,Fan,cooling,4000,1,any,small,50,Kent
+539,Crompton Smart Geyser,Geyser,heating,11000,1,medium,any,2230,Crompton
+540,Bosch 1.5 Ton 3 Star Window AC,AC,cooling,28000,3,any,medium,1010,Bosch
+541,Kent Advanced Geyser,Geyser,heating,10500,4,small,any,2120,Kent
+542,Lloyd Advanced Water Purifier,Water Purifier,purifying,24000,1,medium,any,60,Lloyd
+543,Voltas Eco Water Purifier,Water Purifier,purifying,9000,1,medium,any,50,Voltas
+544,Panasonic 7 kg Fully Automatic Top Load,Washing Machine,cleaning,23500,4,small,any,2240,Panasonic
+545,Samsung 9 kg Fully Automatic Top Load,Washing Machine,cleaning,28500,1,small,any,1050,Samsung
+546,Lloyd Pro Air Purifier,Air Purifier,purifying,15000,3,any,small,50,Lloyd
+547,Philips 7 kg Fully Automatic Front Load,Washing Machine,cleaning,46500,4,large,any,2140,Philips
+548,Godrej Pro Water Purifier,Water Purifier,purifying,21500,4,medium,any,80,Godrej
+549,Carrier Inverter Air Purifier,Air Purifier,purifying,32500,1,any,small,60,Carrier
+550,Havells Smart Fan,Fan,cooling,7500,3,any,large,100,Havells
+551,Bosch 9 kg Fully Automatic Front Load,Washing Machine,cleaning,12500,3,small,any,1350,Bosch
+552,Godrej Premium Water Purifier,Water Purifier,purifying,22500,4,large,any,70,Godrej
+553,Daikin Smart Fan,Fan,cooling,7000,2,any,medium,90,Daikin
+554,Kent Eco Geyser,Geyser,heating,5000,4,medium,any,2650,Kent
+555,Havells 8 kg Fully Automatic Front Load,Washing Machine,cleaning,11500,4,large,any,1890,Havells
+556,Samsung Advanced Geyser,Geyser,heating,4500,1,large,any,2700,Samsung
+557,Dyson Advanced Water Purifier,Water Purifier,purifying,24500,1,large,any,50,Dyson
+558,Godrej 7 kg Fully Automatic Front Load,Washing Machine,cleaning,18500,5,small,any,650,Godrej
+559,Whirlpool 9 kg Fully Automatic Front Load,Washing Machine,cleaning,47500,3,medium,any,1450,Whirlpool
+560,Blue Star 32 L Solo Microwave,Microwave,cooking,10500,4,medium,any,3120,Blue Star
+561,LG 350 L 1 Star Refrigerator,Refrigerator,preserving,36000,1,medium,any,400,LG
+562,Carrier 6 kg Fully Automatic Front Load,Washing Machine,cleaning,23000,4,large,any,2370,Carrier
+563,Bajaj Advanced Geyser,Geyser,heating,4000,3,small,any,2510,Bajaj
+564,Philips Elite Geyser,Geyser,heating,8500,5,medium,any,2670,Philips
+565,LG 350 L 1 Star Refrigerator,Refrigerator,preserving,32500,1,large,any,360,LG
+566,Lloyd Eco Fan,Fan,cooling,6500,3,any,medium,70,Lloyd
+567,LG Inverter Water Purifier,Water Purifier,purifying,9500,4,small,any,70,LG
+568,Havells Elite Geyser,Geyser,heating,8500,3,medium,any,2390,Havells
+569,LG 500 L 4 Star Refrigerator,Refrigerator,preserving,55500,4,large,any,380,LG
+570,Crompton 28 L Convection Microwave,Microwave,cooking,23500,5,large,any,2950,Crompton

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Home Appliance Recommender</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1>AI Appliance Recommender</h1>
+            <p>Find the perfect smart home device tailored to your lifestyle, budget, and needs.</p>
+        </header>
+
+        <main>
+            <div class="mode-toggle">
+                <button class="toggle-btn active" id="chatModeBtn">Smart Chat Assistant</button>
+                <button class="toggle-btn" id="formModeBtn">Advanced Filters</button>
+            </div>
+
+            <!-- Chat Section -->
+            <section class="glass-panel chat-section" id="chatSection">
+                <div class="chat-container">
+                    <div class="chat-history" id="chatHistory">
+                        <div class="chat-message ai">
+                            <div class="message-content">
+                                Hello! I'm your AI Assistant. Tell me what you need! For example:
+                                <br><br>
+                                <em>"I need a fridge under ₹25000 for a family of 4"</em><br>
+                                <em>"Looking for an energy efficient 5-star AC"</em>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="chatForm" class="chat-input-area">
+                        <input type="text" id="chatInput" placeholder="Type your requirements..." required autocomplete="off">
+                        <button type="submit" class="send-btn" id="sendBtn" title="Send Message">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Form Section -->
+            <section class="glass-panel form-section hidden" id="formSection">
+                <h2>Detailed Requirements</h2>
+                <form id="recommenderForm">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="budget">Budget (₹)</label>
+                            <input type="number" id="budget" name="budget" min="1000" placeholder="e.g. 25000">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="purpose">Primary Purpose</label>
+                            <select id="purpose" name="purpose" required>
+                                <option value="" disabled selected>Select Purpose</option>
+                                <option value="cooling">Cooling (AC, Fan)</option>
+                                <option value="preserving">Preserving (Refrigerator)</option>
+                                <option value="cleaning">Cleaning (Washing Machine)</option>
+                                <option value="cooking">Cooking (Microwave)</option>
+                                <option value="purifying">Purifying (Air/Water Purifier)</option>
+                                <option value="heating">Heating (Geyser)</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="family_size">Family Size</label>
+                            <select id="family_size" name="family_size">
+                                <option value="" disabled selected>Select Size</option>
+                                <option value="small">Small (1-2 people)</option>
+                                <option value="medium">Medium (3-4 people)</option>
+                                <option value="large">Large (5+ people)</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="room_size">Room Size</label>
+                            <select id="room_size" name="room_size">
+                                <option value="" disabled selected>Select Size</option>
+                                <option value="small">Small (< 100 sq ft)</option>
+                                <option value="medium">Medium (100-150 sq ft)</option>
+                                <option value="large">Large (> 150 sq ft)</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="energy_preference">Energy Efficiency</label>
+                            <select id="energy_preference" name="energy_preference">
+                                <option value="" disabled selected>Select Preference</option>
+                                <option value="low">Low (Budget Friendly)</option>
+                                <option value="medium">Medium (Balanced)</option>
+                                <option value="high">High (Eco-friendly, 4-5 Stars)</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="brand_preference">Brand Preference (Optional)</label>
+                            <input type="text" id="brand_preference" name="brand_preference" placeholder="e.g. LG, Samsung">
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span>Get Recommendations</span>
+                        <div class="loader hidden"></div>
+                    </button>
+                </form>
+            </section>
+
+            <section class="results-section hidden" id="resultsSection">
+                <h2>Top Recommendations</h2>
+                <div class="cards-container" id="recommendationsContainer">
+                    <!-- Cards will be injected here via JS -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
